@@ -1,0 +1,2508 @@
+{
+  "omar": {
+    "profile": {
+      "name": "Omar Avalos",
+      "affiliation": "Universidad de Guadalajara, Departamento de Electrónica y computación",
+      "interests": [
+        "Optimización",
+        "Identificación de sistemas",
+        "Procesamiento de imágenes",
+        "Energia."
+      ],
+      "total_citations": 866,
+      "h_index": 14,
+      "i10_index": 14,
+      "scholar_url": "https://scholar.google.com/citations?user=uHG4WpAAAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=uHG4WpAAAAAJ&citpid=4"
+    },
+    "publications": [
+      {
+        "title": "Cross entropy based thresholding for magnetic resonance brain images using Crow Search Algorithm",
+        "authors": "Diego Oliva and Salvador Hinojosa and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2017,
+        "venue": "",
+        "citations": 210,
+        "link": "https://www.sciencedirect.com/science/article/pii/S095741741730132X"
+      },
+      {
+        "title": "An improved crow search algorithm applied to energy problems",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Omar Avalos and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldivar",
+        "year": 2018,
+        "venue": "",
+        "citations": 123,
+        "link": "https://www.mdpi.com/1996-1073/11/3/571"
+      },
+      {
+        "title": "Nonlinear system identification based on ANFIS-Hammerstein model using Gravitational search algorithm",
+        "authors": "Erik Cuevas and Primitivo Díaz and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2018,
+        "venue": "",
+        "citations": 72,
+        "link": "https://link.springer.com/article/10.1007/s10489-017-0969-1"
+      },
+      {
+        "title": "A comparison of evolutionary computation techniques for IIR model identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Salvador Hinojosa and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2014,
+        "venue": "",
+        "citations": 72,
+        "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2014/827206"
+      },
+      {
+        "title": "Improving multi-criterion optimization with chaos: a novel multi-objective chaotic crow search algorithm",
+        "authors": "Salvador Hinojosa and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2018,
+        "venue": "",
+        "citations": 65,
+        "link": "https://link.springer.com/article/10.1007/s00521-017-3251-x"
+      },
+      {
+        "title": "Differential evolution: A survey on their operators and variants",
+        "authors": "Elivier Reyes-Davila and Eduardo H Haro and Angel Casas-Ordaz and Diego Oliva and Omar Avalos",
+        "year": 2025,
+        "venue": "",
+        "citations": 42,
+        "link": "https://link.springer.com/article/10.1007/s11831-024-10136-0"
+      },
+      {
+        "title": "Flower pollination algorithm for multimodal optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Omar Avalos",
+        "year": 2017,
+        "venue": "",
+        "citations": 37,
+        "link": "https://link.springer.com/article/10.2991/ijcis.2017.10.1.42"
+      },
+      {
+        "title": "A hybrid optimization approach based on clustering and chaotic sequences",
+        "authors": "Jorge Gálvez and Erik Cuevas and Héctor Becerra and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 32,
+        "link": "https://link.springer.com/article/10.1007/s13042-019-00979-6"
+      },
+      {
+        "title": "Induction motor parameter identification using a gravitational search algorithm",
+        "authors": "Omar Avalos and Erik Cuevas and Jorge Gálvez",
+        "year": 2016,
+        "venue": "",
+        "citations": 30,
+        "link": "https://www.mdpi.com/2073-431X/5/2/6"
+      },
+      {
+        "title": "GSA for machine learning problems: A comprehensive overview",
+        "authors": "Omar Avalos",
+        "year": 2021,
+        "venue": "",
+        "citations": 29,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0307904X2030665X"
+      },
+      {
+        "title": "Contrast enhancement in images by homomorphic filtering and cluster-chaotic optimization",
+        "authors": "Ángel Chavarín and Erik Cuevas and Omar Avalos and Jorge Gálvez and Marco Perez-Cisneros",
+        "year": 2023,
+        "venue": "",
+        "citations": 22,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10155449/"
+      },
+      {
+        "title": "Recent metaheuristics algorithms for parameter identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 17,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-28917-1.pdf"
+      },
+      {
+        "title": "Improved crow search algorithm for optimal flexible manufacturing process planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Díaz",
+        "year": 2024,
+        "venue": "",
+        "citations": 16,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417423017451"
+      },
+      {
+        "title": "An advanced initialization technique for metaheuristic optimization: a fusion of Latin hypercube sampling and evolutionary behaviors",
+        "authors": "Hector Escobar-Cuevas and Erik Cuevas and Karla Avila and Omar Avalos",
+        "year": 2024,
+        "venue": "",
+        "citations": 15,
+        "link": "https://link.springer.com/article/10.1007/s40314-024-02744-0"
+      },
+      {
+        "title": "Optimizing trigger timing in minimal ovarian stimulation for in vitro fertilization using machine learning models with random search hyperparameter tuning",
+        "authors": "Nayeli Areli Pérez-Padilla and Rodolfo Garcia-Sanchez and Omar Avalos and Jorge Gálvez and Minglei Bian and Liang Yu and Yimin Shu and Ming Feng and Frank D Yelian",
+        "year": 2024,
+        "venue": "",
+        "citations": 9,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0010482524009417"
+      },
+      {
+        "title": "Fuzzy logic based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 9,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_6"
+      },
+      {
+        "title": "An Integrated Process Planning and Scheduling problem solved from an adaptive multi-objective perspective",
+        "authors": "Eduardo H Haro and Omar Avalos and Jorge Gálvez and Octavio Camarena",
+        "year": 2024,
+        "venue": "",
+        "citations": 7,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0278612524001146"
+      },
+      {
+        "title": "IIR system identification using several optimization techniques: a review analysis",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_5"
+      },
+      {
+        "title": "An enhanced crow search algorithm applied to energy approaches",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_3"
+      },
+      {
+        "title": "An accurate flexible process planning using an adaptive genetic algorithm",
+        "authors": "Eduardo H Haro and Omar Avalos and Octavio Camarena and Erik Cuevas",
+        "year": 2023,
+        "venue": "",
+        "citations": 5,
+        "link": "https://link.springer.com/article/10.1007/s00521-022-07811-3"
+      },
+      {
+        "title": "Bio-inspired algorithms",
+        "authors": "Fernando Wario and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.sciencedirect.com/science/article/pii/B9780128201251000233"
+      },
+      {
+        "title": "Gravitational search algorithm for non-linear system identification using ANFIS-Hammerstein approach",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 5,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_5"
+      },
+      {
+        "title": "Remote sensing imagery segmentation based on multi-objective optimization algorithms",
+        "authors": "Salvador Hinojosa and Omar Avalos and Jorge Gálvez and Diego Oliva and Erik Cuevas and Marco Pérez-Cisneros",
+        "year": 2018,
+        "venue": "",
+        "citations": 5,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8625215/"
+      },
+      {
+        "title": "Knowledge-based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 4,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_8"
+      },
+      {
+        "title": "Comparison of solar cells parameters estimation using several optimization algorithms",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 4,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_4"
+      },
+      {
+        "title": "Machine Learning and Metaheuristic Computation",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2024,
+        "venue": "",
+        "citations": 3,
+        "link": "https://books.google.com/books?hl=en&lr=&id=HXkvEQAAQBAJ&oi=fnd&pg=PP15&dq=info:TT8SBxLExXQJ:scholar.google.com&ots=uRHdoA3tBU&sig=2ZWOW4G68n0uaJId_LH8XL23h68"
+      },
+      {
+        "title": "Analysis and comparison of metaheuristics",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2023,
+        "venue": "",
+        "citations": 3,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-031-20105-9.pdf"
+      },
+      {
+        "title": "Improving the selection of differential evolution through a quartile-based ranked operator",
+        "authors": "Eduardo H Haro and Diego Oliva and Angel Casas-Ordaz and Elivier Reyes-Davila and Omar Avalos",
+        "year": 2025,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/article/10.1007/s13042-024-02409-8"
+      },
+      {
+        "title": "Fundamental machine learning methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 2,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753105/"
+      },
+      {
+        "title": "Main Metaheuristic Techniques",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 1,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753124/"
+      },
+      {
+        "title": "Fundamentals of metaheuristic computation",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_1"
+      },
+      {
+        "title": "Fractional-order estimation using via locust search algorithm",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_6"
+      },
+      {
+        "title": "A Comparative Approach for Two-Dimensional Digital IIR Filter Design Applying Different Evolutionary Computational Techniques",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_2"
+      },
+      {
+        "title": "Image thresholding with metaheuristic algorithms for cerebral injuries",
+        "authors": "Ángel Chavarin and Jorge Gálvez and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-40977-7_20"
+      },
+      {
+        "title": "Neighborhood based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_7"
+      },
+      {
+        "title": "Optimization Techniques in Parameters Setting for Induction Motor",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_2"
+      },
+      {
+        "title": "A Comparison of Evolutionary Computation Techniques for Parameter Estimation of Chaotic Systems",
+        "authors": "Jorge Gálvez and Gustavo R Hernández and Omar Avalos and Angel Casas-Ordaz and Marco Perez-Cinseros and Diego Oliva",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.icck.org/article/abs/tsel.2025.913117"
+      },
+      {
+        "title": "Analysis on the Performance of Evolutionary Strategies for Solving the Wind Farm Layout Optimization Problem",
+        "authors": "Eduardo H Haro and Luis A Beltran and Eric L Marin and Omar Avalos and Octavio Camarena",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-78440-8_30"
+      },
+      {
+        "title": "Optimization of Radial Distribution Networks Through an Improved African Vulture Optimization Algorithm",
+        "authors": "Eduardo H Haro and Mario A Navarro and Primitivo Diaz and Omar Avalos and Eric L Marin",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-78440-8_31"
+      },
+      {
+        "title": "A cluster chaotic optimization for solving power loss and voltage profiles problems on electrical distribution networks",
+        "authors": "Primitivo Diaz and Eduardo H Haro and Omar Avalos and Nayeli Perez",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705125001923"
+      },
+      {
+        "title": "Metaheuristic Techniques for Fine‐Tuning Parameter of Complex Systems",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753120/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Modifying the Search Strategy",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753125/"
+      },
+      {
+        "title": "Metaheuristic Methods for Dimensional Reduction",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753112/"
+      },
+      {
+        "title": "Techniques of Machine Learning Mixed with Metaheuristic Methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753128/"
+      },
+      {
+        "title": "Metaheuristic Methods for Clustering",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753117/"
+      },
+      {
+        "title": "Metaheuristic Methods for Regression",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753116/"
+      },
+      {
+        "title": "Metaheuristic Methods for Classification",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753106/"
+      },
+      {
+        "title": "Fundamentals of Machine Learning",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753126/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Producing Metaheuristic Operators",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753104/"
+      },
+      {
+        "title": "IMPROVING OVULATION TRIGGER TIMING WITH ARTIFICIAL INTELLIGENCE (AI) TO INCREASE FROZEN EMBRYO YIELD DURING OVARIAN STIMULATION CYCLES",
+        "authors": "Rodolfo Garcia Sanchez and Nayeli Perez Padilla and Frank D Yelian and Omar Avalos and Jorge Galvez and Minglei Bian and Liang Yu and Yimin Shu and Ming Feng",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.fertstert.org/article/S0015-0282(24)00799-4/abstract"
+      },
+      {
+        "title": "Comparison of Metaheuristics for Chaotic Systems Estimation",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_3"
+      },
+      {
+        "title": "Comparison of Metaheuristics Techniques and Agent-Based Approaches",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_8"
+      },
+      {
+        "title": "Comparison of Optimization Techniques for Solar Cells Parameter Identification",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_7"
+      },
+      {
+        "title": "Comparison Study of Novel Evolutionary Algorithms for Elliptical Shapes in Images",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_4"
+      },
+      {
+        "title": "A Review on Integrating Photogrammetry and Deep Learning for Semantic Segmentation Applications",
+        "authors": "Jorge Gálvez and Heriberto Zapata and Omar Avalos and Nayeli Pérez-Padilla and Victor García",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://astraeditorialshop.com/wp-content/uploads/2025/11/3_A-Review-on-Integrating.pdf"
+      },
+      {
+        "title": "CONTRAST ENHANCEMENT IN GRAYSCALE AND COLOR IMAGES BY HOMOMORPHIC FILTERING AND CLUSTER-CHAOTIC OPTIMIZATION (CCO)",
+        "authors": "Ángel Chavarín and Omar Avalos and Jorge Gálvez and Fernando Wario and Nayeli Pérez",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://research.latinxinai.org/papers/cvpr/2023/pdf/Angel_Chavarin.pdf"
+      },
+      {
+        "title": "Improved Crow Search Algorithm for Optimal Flexible Process Planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Diaz",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4139566"
+      }
+    ]
+  },
+  "octavio": {
+    "profile": {
+      "name": "Octavio Camarena",
+      "affiliation": "Profesor Investigador Asociado A, Universidad de Guadalajara",
+      "interests": [
+        "Robótica",
+        "Algoritmos metaheurísticos",
+        "ciencia de datos"
+      ],
+      "total_citations": 299,
+      "h_index": 9,
+      "i10_index": 9,
+      "scholar_url": "https://scholar.google.com/citations?user=kJq0xtUAAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=kJq0xtUAAAAJ&citpid=1"
+    },
+    "publications": [
+      {
+        "title": "A swarm approach for improving voltage profiles and reduce power loss on electrical distribution networks",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Octavio Camarena and Fernando Abraham Fausto Martinez and Adrián González",
+        "year": 2018,
+        "venue": "",
+        "citations": 78,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8457499/"
+      },
+      {
+        "title": "A new metaheuristic optimization methodology based on fuzzy logic",
+        "authors": "Margarita Arimatea Díaz-Cortés and Erik Cuevas and Jorge Gálvez and Octavio Camarena",
+        "year": 2017,
+        "venue": "",
+        "citations": 43,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1568494617305203"
+      },
+      {
+        "title": "Group-based synchronous-asynchronous grey wolf optimizer",
+        "authors": "Alma Rodríguez and Octavio Camarena and Erik Cuevas and Itzel Aranguren and Arturo Valdivia-G and Bernardo Morales-Castañeda and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2021,
+        "venue": "",
+        "citations": 26,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0307904X20307149"
+      },
+      {
+        "title": "A states of matter search-based approach for solving the problem of intelligent power allocation in plug-in hybrid electric vehicles",
+        "authors": "Arturo Valdivia-Gonzalez and Daniel Zaldívar and Fernando Fausto and Octavio Camarena and Erik Cuevas and Marco Perez-Cisneros",
+        "year": 2017,
+        "venue": "",
+        "citations": 25,
+        "link": "https://www.mdpi.com/1996-1073/10/1/92"
+      },
+      {
+        "title": "Experimental analysis between exploration and exploitation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 24,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_10"
+      },
+      {
+        "title": "gonzález, m",
+        "authors": "A Díaz and Mc Coy",
+        "year": 2018,
+        "venue": "",
+        "citations": 18,
+        "link": "https://arvidamiddle.net/wp-content/uploads/2024-2025-School-Map.pdf"
+      },
+      {
+        "title": "Ls‐II: An Improved Locust Search Algorithm for Solving Optimization Problems",
+        "authors": "Octavio Camarena and Erik Cuevas and Marco Pérez-Cisneros and Fernando Fausto and Adrián González and Arturo Valdivia",
+        "year": 2018,
+        "venue": "",
+        "citations": 18,
+        "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2018/4148975"
+      },
+      {
+        "title": "A new histogram equalization technique for contrast enhancement of grayscale images using the differential evolution algorithm",
+        "authors": "Beatriz A Rivera-Aguilar and Erik Cuevas and Marco Pérez and Octavio Camarena and Alma Rodríguez",
+        "year": 2024,
+        "venue": "",
+        "citations": 17,
+        "link": "https://link.springer.com/article/10.1007/s00521-024-09739-2"
+      },
+      {
+        "title": "Improved crow search algorithm for optimal flexible manufacturing process planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Díaz",
+        "year": 2024,
+        "venue": "",
+        "citations": 16,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417423017451"
+      },
+      {
+        "title": "An Integrated Process Planning and Scheduling problem solved from an adaptive multi-objective perspective",
+        "authors": "Eduardo H Haro and Omar Avalos and Jorge Gálvez and Octavio Camarena",
+        "year": 2024,
+        "venue": "",
+        "citations": 7,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0278612524001146"
+      },
+      {
+        "title": "Metaheuristic Computation: A Performance Perspective",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2021,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-58100-8.pdf"
+      },
+      {
+        "title": "ANFIS-Hammerstein model for nonlinear systems identification using GSA",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 6,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_5"
+      },
+      {
+        "title": "An accurate flexible process planning using an adaptive genetic algorithm",
+        "authors": "Eduardo H Haro and Omar Avalos and Octavio Camarena and Erik Cuevas",
+        "year": 2023,
+        "venue": "",
+        "citations": 5,
+        "link": "https://link.springer.com/article/10.1007/s00521-022-07811-3"
+      },
+      {
+        "title": "Introductory Concepts of Metaheuristic Computation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 3,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_1"
+      },
+      {
+        "title": "An Enhanced Swarm Method Based on the Locust Search Algorithm",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_2"
+      },
+      {
+        "title": "A Metaheuristic Computation Scheme to Solve Energy Problems",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_4"
+      },
+      {
+        "title": "A Metaheuristic Methodology Based on Fuzzy Logic Principles",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_3"
+      },
+      {
+        "title": "A states of matter search-based scheme to solve the problem of power allocation in plug-in electric cars",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_6"
+      },
+      {
+        "title": "Detection of White Blood Cells with Metaheuristic Computation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_9"
+      },
+      {
+        "title": "Analysis on the Performance of Evolutionary Strategies for Solving the Wind Farm Layout Optimization Problem",
+        "authors": "Eduardo H Haro and Luis A Beltran and Eric L Marin and Omar Avalos and Octavio Camarena",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-78440-8_30"
+      },
+      {
+        "title": "El impacto del cómputo evolutivo y las meta-heurísticas en la industria y la sustentabilidad",
+        "authors": "José Eduardo Hernández Haro and Omar Avalos Álvarez and José Octavio Camarena Méndez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.researchgate.net/profile/Eduardo-H-Haro/publication/369440591_El_impacto_del_computo_evolutivo_y_las_meta-heuristicas_en_la_industria_y_la_sustentabilidad_El_sector_industrial_y_la_planeacion_flexi-_ble_de_procesos/links/641b7938a1b72772e41cf7e6/El-impacto-del-computo-evolutivo-y-las-meta-heuristicas-en-la-industria-y-la-sustentabilidad-El-sector-industrial-y-la-planeacion-flexi-ble-de-procesos.pdf"
+      },
+      {
+        "title": "Group-based synchronous-asynchronous Grey Wolf Optimizer",
+        "authors": "Octavio Camarena and Erik Cuevas and Itzel Aranguren and Arturo Valdivia and Bernardo Morales-Castañeda and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2021,
+        "venue": "",
+        "citations": 0,
+        "link": "https://scripta.up.edu.mx/entities/publication/51297ac9-1f83-4ace-8a88-d0603eb5a699"
+      },
+      {
+        "title": "Locus Search Method for Power Loss Reduction on Distribution Networks",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_7"
+      },
+      {
+        "title": "Blood Vessel and Optic Disc Segmentation Based on a Metaheuristic Method",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_8"
+      },
+      {
+        "title": "Research Article Ls-II: An Improved Locust Search Algorithm for Solving Optimization Problems",
+        "authors": "Octavio Camarena and Erik Cuevas and Marco Pérez-Cisneros and Fernando Fausto and Adrián González and Arturo Valdivia",
+        "year": 2018,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.academia.edu/download/103370740/4148975.pdf"
+      },
+      {
+        "title": "Improved Crow Search Algorithm for Optimal Flexible Process Planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Diaz",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4139566"
+      }
+    ]
+  },
+  "salvador": {
+    "profile": {
+      "name": "Salvador Miguel Hinojosa Cervantes",
+      "affiliation": "Tecnológico de Monterrey",
+      "interests": [
+        "Inteligencia artificial",
+        "procesamiento de imágenes",
+        "optimización"
+      ],
+      "total_citations": 1559,
+      "h_index": 20,
+      "i10_index": 29,
+      "scholar_url": "https://scholar.google.com/citations?user=G-GXb7oAAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=G-GXb7oAAAAJ&citpid=3"
+    },
+    "publications": [
+      {
+        "title": "Cross entropy based thresholding for magnetic resonance brain images using Crow Search Algorithm",
+        "authors": "Diego Oliva and Salvador Hinojosa and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2017,
+        "venue": "",
+        "citations": 210,
+        "link": "https://www.sciencedirect.com/science/article/pii/S095741741730132X"
+      },
+      {
+        "title": "A multi-level thresholding method for breast thermograms analysis using Dragonfly algorithm",
+        "authors": "Margarita-Arimatea Díaz-Cortés and Noé Ortega-Sánchez and Salvador Hinojosa and Diego Oliva and Erik Cuevas and Raúl Rojas and Anton Demin",
+        "year": 2018,
+        "venue": "",
+        "citations": 124,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1350449518303487"
+      },
+      {
+        "title": "An Improved Crow Search Algorithm Applied to Energy Problems",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Omar Avalos and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldivar",
+        "year": 2018,
+        "venue": "",
+        "citations": 123,
+        "link": "https://www.mdpi.com/1996-1073/11/3/571"
+      },
+      {
+        "title": "Image segmentation by minimum cross entropy using evolutionary methods",
+        "authors": "Diego Oliva and Salvador Hinojosa and Valentín Osuna-Enciso and Erik Cuevas and Marco Pérez-Cisneros and Gildardo Sanchez-Ante",
+        "year": 2019,
+        "venue": "",
+        "citations": 87,
+        "link": "https://link.springer.com/article/10.1007/s00500-017-2794-1"
+      },
+      {
+        "title": "Context based image segmentation using antlion optimization and sine cosine algorithm",
+        "authors": "Diego Oliva and Salvador Hinojosa and Mohamed Abd Elaziz and Noé Ortega-Sánchez",
+        "year": 2018,
+        "venue": "",
+        "citations": 76,
+        "link": "https://link.springer.com/article/10.1007/s11042-018-5815-x"
+      },
+      {
+        "title": "A comparison of evolutionary computation techniques for IIR model identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Salvador Hinojosa and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2014,
+        "venue": "",
+        "citations": 72,
+        "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2014/827206"
+      },
+      {
+        "title": "Entropy-based imagery segmentation for breast histology using the Stochastic Fractal Search",
+        "authors": "Salvador Hinojosa and Krishna Gopal Dhal and Mohamed Abd Elaziz and Diego Oliva and Erik Cuevas",
+        "year": 2018,
+        "venue": "",
+        "citations": 70,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0925231218310968"
+      },
+      {
+        "title": "Metaheuristic algorithms for image segmentation: theory and applications",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 69,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-12931-6.pdf"
+      },
+      {
+        "title": "Improving multi-criterion optimization with chaos: a novel multi-objective chaotic crow search algorithm",
+        "authors": "Salvador Hinojosa and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2018,
+        "venue": "",
+        "citations": 65,
+        "link": "https://link.springer.com/article/10.1007/s00521-017-3251-x"
+      },
+      {
+        "title": "An optimized Kernel Extreme Learning Machine for the classification of the autism spectrum disorder by using gaze tracking images",
+        "authors": "Angel Gaspar and Diego Oliva and Salvador Hinojosa and Itzel Aranguren and Daniel Zaldivar",
+        "year": 2022,
+        "venue": "",
+        "citations": 61,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1568494622001314"
+      },
+      {
+        "title": "Opposition-based moth swarm algorithm",
+        "authors": "Diego Oliva and Sara Esquivel-Torres and Salvador Hinojosa and Marco Pérez-Cisneros and Valentín Osuna-Enciso and Noé Ortega-Sánchez and Gaurav Dhiman and Ali Asghar Heidari",
+        "year": 2021,
+        "venue": "",
+        "citations": 57,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417421008927"
+      },
+      {
+        "title": "Metaheuristics in machine learning: theory and applications",
+        "authors": "Diego Oliva and Essam H Houssein and Salvador Hinojosa",
+        "year": 2021,
+        "venue": "",
+        "citations": 55,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-70542-8.pdf"
+      },
+      {
+        "title": "Side-Blotched Lizard Algorithm: A polymorphic population approach",
+        "authors": "Oscar Maciel and Erik Cuevas and Mario A Navarro and Daniel Zaldívar and Salvador Hinojosa",
+        "year": 2020,
+        "venue": "",
+        "citations": 53,
+        "link": "https://www.sciencedirect.com/science/article/pii/S156849461930821X"
+      },
+      {
+        "title": "Multilevel thresholding for image segmentation based on metaheuristic algorithms",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 43,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_6"
+      },
+      {
+        "title": "Multilevel thresholding by fuzzy type II sets using evolutionary algorithms",
+        "authors": "Diego Oliva and Sayan Nag and Mohamed Abd Elaziz and Uddalok Sarkar and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 32,
+        "link": "https://www.sciencedirect.com/science/article/pii/S2210650218303353"
+      },
+      {
+        "title": "Improving image thresholding by the type II fuzzy entropy and a hybrid optimization algorithm: M. Abd Elaziz et al.",
+        "authors": "Mohamed Abd Elaziz and Uddalok Sarkar and Sayan Nag and Salvador Hinojosa and Diego Oliva",
+        "year": 2020,
+        "venue": "",
+        "citations": 31,
+        "link": "https://link.springer.com/article/10.1007/s00500-020-04842-7"
+      },
+      {
+        "title": "Fuzzy Simheuristics: Solving Optimization Problems under Stochastic and Uncertainty Scenarios",
+        "authors": "Diego Oliva and Pedro Copado and Salvador Hinojosa and Javier Panadero and Daniel Riera and Angel A Juan",
+        "year": 2020,
+        "venue": "",
+        "citations": 26,
+        "link": "https://www.mdpi.com/2227-7390/8/12/2240"
+      },
+      {
+        "title": "Differential Evolution-based Neural Network Training Incorporating a Centroid-based Strategy and Dynamic Opposition-based Learning",
+        "authors": "Seyed Jalaleddin Mousavirad and Diego Oliva and Salvador Hinojosa and Gerald Schaefer",
+        "year": 2021,
+        "venue": "",
+        "citations": 21,
+        "link": "https://ieeexplore.ieee.org/abstract/document/9504801/"
+      },
+      {
+        "title": "Unassisted thresholding based on multi-objective evolutionary algorithms",
+        "authors": "Salvador Hinojosa and Omar Avalos and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Daniel Zaldivar and Jorge Gálvez",
+        "year": 2018,
+        "venue": "",
+        "citations": 21,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705118303356"
+      },
+      {
+        "title": "Balancing the Influence of Evolutionary Operators for Global optimization",
+        "authors": "Diego Oliva and Erick Rodriguez-Esparza and Marcella SR Martins and Mohamed Abd Elaziz and Salvador Hinojosa and Ahmed A Ewees and Songfeng Lu",
+        "year": 2020,
+        "venue": "",
+        "citations": 20,
+        "link": "https://ieeexplore.ieee.org/abstract/document/9185766/"
+      },
+      {
+        "title": "Population-based self-adaptive Generalised Masi Entropy for image segmentation: A novel representation",
+        "authors": "Seyed Jalaleddin Mousavirad and Diego Oliva and Ripon K Chakrabortty and Davood Zabihzadeh and Salvador Hinojosa",
+        "year": 2022,
+        "venue": "",
+        "citations": 19,
+        "link": "https://www.sciencedirect.com/science/article/pii/S095070512200274X"
+      },
+      {
+        "title": "Thermal image segmentation using evolutionary computation techniques",
+        "authors": "Salvador Hinojosa and Gonzalo Pajares and Erik Cuevas and Noé Ortega-Sanchez",
+        "year": 2017,
+        "venue": "",
+        "citations": 19,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-319-63754-9_4"
+      },
+      {
+        "title": "Image processing",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 17,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_4"
+      },
+      {
+        "title": "Applications of Hybrid Metaheuristic Algorithms for Image Processing",
+        "authors": "Diego Oliva and Salvador Hinojosa",
+        "year": 2020,
+        "venue": "",
+        "citations": 16,
+        "link": "https://books.google.com/books?hl=en&lr=&id=IYPZDwAAQBAJ&oi=fnd&pg=PR5&dq=info:qjLrHN_kObkJ:scholar.google.com&ots=ak9TstrhnL&sig=XUIoTh7H9o-Xmb0w7T-wh7BZ18E"
+      },
+      {
+        "title": "Fuzzy entropy approaches for image segmentation",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 16,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_11"
+      },
+      {
+        "title": "Reducing overlapped pixels: a multi-objective color thresholding approach",
+        "authors": "Salvador Hinojosa and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Daniel Zaldivar and Marco Perez-Cisneros",
+        "year": 2022,
+        "venue": "",
+        "citations": 15,
+        "link": "https://www.academia.edu/download/89933775/s00500-019-04315-620220819-1-1q05jj.pdf"
+      },
+      {
+        "title": "Kernel Recursive Least Square Approach for Power System Harmonic Estimation",
+        "authors": "Omar Avalos and Erik Cuevas and Héctor G Becerra and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldívar",
+        "year": 2021,
+        "venue": "",
+        "citations": 14,
+        "link": "https://www.tandfonline.com/doi/abs/10.1080/15325008.2021.1908457"
+      },
+      {
+        "title": "Engineering applications of metaheuristics: an introduction",
+        "authors": "Diego Oliva and Salvador Hinojosa and MV Demeshko",
+        "year": 2017,
+        "venue": "",
+        "citations": 11,
+        "link": "https://iopscience.iop.org/article/10.1088/1742-6596/803/1/012111/meta"
+      },
+      {
+        "title": "A hyper-heuristic guided by a probabilistic graphical model for single-objective real-parameter optimization",
+        "authors": "Diego Oliva and Marcella SR Martins and Salvador Hinojosa and Mohamed Abd Elaziz and Paulo Victor dos Santos and Gelson da Cruz and Seyed Jalaleddin Mousavirad",
+        "year": 2022,
+        "venue": "",
+        "citations": 10,
+        "link": "https://link.springer.com/article/10.1007/s13042-022-01623-6"
+      },
+      {
+        "title": "Otsu’s between class variance and the tree seed algorithm",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 9,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_7"
+      },
+      {
+        "title": "Real-time video thresholding using evolutionary techniques and cross entropy",
+        "authors": "Salvador Hinojosa and Diego Oliva and Erik Cuevas and Marco Pérez-Cisneros and Gonzalo Pájares",
+        "year": 2018,
+        "venue": "",
+        "citations": 9,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8397184/"
+      },
+      {
+        "title": "A reactive model based on neighborhood consensus for continuous optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Salvador Hinojosa and Omar Avalos and Marco Pérez-Cisneros",
+        "year": 2019,
+        "venue": "",
+        "citations": 8,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417418307802"
+      },
+      {
+        "title": "Image segmentation using metaheuristics",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 8,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_5"
+      },
+      {
+        "title": "Image segmentation as a multiobjective optimization problem",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa and Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 8,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_13"
+      },
+      {
+        "title": "Electromagnetism-like mechanism with collective animal behavior for multimodal optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Omar Avalos and Diego Oliva and Salvador Hinojosa",
+        "year": 2018,
+        "venue": "",
+        "citations": 8,
+        "link": "https://link.springer.com/article/10.1007/s10489-017-1090-1"
+      },
+      {
+        "title": "Handling stagnation through diversity analysis: A new set of operators for evolutionary algorithms",
+        "authors": "Bernardo Morales-Castaneda and Oscar Maciel-Castillo and Mario A Navarro and Itzel Aranguren and Arturo Valdivia and Alfonso Ramos-Michel and Diego Oliva and Salvador Hinojosa",
+        "year": 2022,
+        "venue": "",
+        "citations": 7,
+        "link": "https://ieeexplore.ieee.org/abstract/document/9870284/"
+      },
+      {
+        "title": "Metaheuristic optimization",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_3"
+      },
+      {
+        "title": "HCS-BBD: an effective population-based approach for multi-level thresholding",
+        "authors": "Seyed Jalaleddin Mousavirad and Gerald Schaefer and Diego Oliva and Salvador Hinojosa",
+        "year": 2021,
+        "venue": "",
+        "citations": 6,
+        "link": "https://dl.acm.org/doi/abs/10.1145/3449726.3463149"
+      },
+      {
+        "title": "Multilevel segmentation for automatic detection of malignant masses in digital mammograms based on threshold comparison",
+        "authors": "Erick Rodríguez-Esparza and Laura A Zanella-Calzada and Diego Oliva and Salvador Hinojosa and Marco Pérez-Cisneros",
+        "year": 2019,
+        "venue": "",
+        "citations": 6,
+        "link": "https://ieeexplore.ieee.org/abstract/document/9037030/"
+      },
+      {
+        "title": "A comparative study of evolutionary computation techniques for solar cells parameter estimation",
+        "authors": "Omar Avalos and Erik Cuevas and Arturo Valdivia-González and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldívar and Diego Oliva",
+        "year": 2019,
+        "venue": "",
+        "citations": 6,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S1405-55462019000100231&script=sci_arttext&tlng=en"
+      },
+      {
+        "title": "Modern Metaheuristics in Image Processing",
+        "authors": "Diego Oliva and Noe Ortega-Sánchez and Salvador Hinojosa and Marco Pérez-Cisneros",
+        "year": 2022,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.taylorfrancis.com/books/mono/10.1201/9781003183501/modern-metaheuristics-image-processing-diego-oliva-noe-ortega-s%C3%A1nchez-salvador-hinojosa-marco-p%C3%A9rez-cisneros"
+      },
+      {
+        "title": "Remote sensing imagery segmentation based on multi-objective optimization algorithms",
+        "authors": "Salvador Hinojosa and Omar Avalos and Jorge Gálvez and Diego Oliva and Erik Cuevas and Marco Pérez-Cisneros",
+        "year": 2018,
+        "venue": "",
+        "citations": 5,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8625215/"
+      },
+      {
+        "title": "OBF-Psychiatric, a motor activity dataset of patients diagnosed with major depression, schizophrenia, and ADHD",
+        "authors": "Enrique Garcia-Ceja and Andrea Stautland and Michael A Riegler and Pål Halvorsen and Salvador Hinojosa and Gilberto Ochoa-Ruiz and Jan O Berle and Wenche Førland and Kristin Mjeldheim and Ketil Joachim Oedegaard and Petter Jakobsen",
+        "year": 2025,
+        "venue": "",
+        "citations": 3,
+        "link": "https://www.nature.com/articles/s41597-025-04384-3"
+      },
+      {
+        "title": "Improving the Convergence and Diversity in Differential Evolution Through a Stock Market Criterion",
+        "authors": "Mario A Navarro and Alfonso Ramos-Michel and Angel Gaspar and Diego Oliva and Salvador Hinojosa and Seyed Jalaleddin Mousavirad and Marco Pérez-Cisneros",
+        "year": 2022,
+        "venue": "",
+        "citations": 3,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-02462-7_11"
+      },
+      {
+        "title": "Improving Prostate Image Segmentation Based on Equilibrium Optimizer and Cross-Entropy.",
+        "authors": "Omar Zarate and Salvador Hinojosa and Daniel Ortiz-Joachin",
+        "year": 2024,
+        "venue": "",
+        "citations": 2,
+        "link": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=20763417&AN=180782798&h=t%2BE0tEGXLhK40gwTiNWuHfytddORd7w9Zrh%2Fzs%2FcfD9UW7Ys0C1BMX1sP76eWevmagR%2BYqJH9mHsBpBw5GKUWA%3D%3D&crl=c"
+      },
+      {
+        "title": "Clustering algorithms for image segmentation",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa and Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_14"
+      },
+      {
+        "title": "Image segmentation using Kapur’s entropy and a hybrid optimization algorithm",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa and Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_8"
+      },
+      {
+        "title": "Algoritmos metaheurísticos para la segmentación de imágenes",
+        "authors": "Salvador Miguel Hinojosa Cervantes",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://docta.ucm.es/entities/publication/f615d0ae-5f60-4c03-aa10-477fcbf08a64"
+      },
+      {
+        "title": "Tsallis Entropy for Image Thresholding",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_9"
+      },
+      {
+        "title": "Beyond SWE-Bench: A Compiler-Assisted Pipeline for Multi-language Automated Program Repair",
+        "authors": "Moises Pineda and Diego Luna and Mariana Esquivel and Jesús Bours and Juan Salazar and Dainel Flores-Araiza and Salvador Hinojosa",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-032-09044-7_9"
+      },
+      {
+        "title": "Beyond SWE-Bench: A Compiler-Assisted Pipeline for Multi-language Automated",
+        "authors": "Dainel Flores-Araiza and Salvador Hinojosa",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": ""
+      },
+      {
+        "title": "Improving prototypical parts abstraction for case-based reasoning explanations designed for the kidney stone type recognition",
+        "authors": "Daniel Flores-Araiza and Francisco Lopez-Tiro and Clément Larose and Salvador Hinojosa and Andres Mendez-Vazquez and Miguel Gonzalez-Mendoza and Gilberto Ochoa-Ruiz and Christian Daul",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0933365725002015"
+      },
+      {
+        "title": "Evolutionary Algorithms in Code Smell Detection: A Feature Selection Approach for Software Engineering",
+        "authors": "Diego Avalos and Salvador Hinojosa",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-78440-8_20"
+      },
+      {
+        "title": "Population-based self-adaptive Generalised Masi Entropy for image segmentation: A novel representation",
+        "authors": "Mousavirad Seyed Jalaleddin and Diego Oliva and Ripon K Chakrabortty and Davood Zabihzadeh and Salvador Hinojosa",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:1849202"
+      },
+      {
+        "title": "Diagnostico de caries mediante dos herramientas en el grado de Odontología: DIAGNOdent™ pen. e Inteligencia Artificial",
+        "authors": "Vicente Vera González and Ignacio Joaquín Aliaga Vera and Alvaro Enrique Garcia Barbero and María Pedrera Canal and Daniel Aliaga Vera and Beatriz Hernando Dumaraog and Andrés Sanchez Monescillo and Gonzalo Pajares Martinsanz and Javier Dormido Canto and Salvador Miguel Hinojosa Cervantes and Pedro Javier Herrera Caro and José Miguel Guerrero Hernández and Sara Pérez Carabaza",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://docta.ucm.es/bitstreams/a82fb460-d31d-40d6-99d8-426e232d4ac3/download"
+      },
+      {
+        "title": "Improving the estimation of parameters in induction motors using an evolutionary computation algorithm",
+        "authors": "Diego Oliva and Salvador Hinojosa and Marcella SR Martins and Erick Rodriguez-Esparza and Noé Ortega-Sánchez and Marco Pérez-Cisneros",
+        "year": 2019,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/9037056/"
+      },
+      {
+        "title": "Aplicación de técnicas de inteligencia artificial para el diagnóstico de osteoporosis mediante el análisis de ortopantomografías como ayuda a la enseñanza e investigación",
+        "authors": "Vicente Vera González and Ignacio Joaquín Aliaga Vera and Álvaro Enrique García Barbero and María Pedrera Canal and Daniel Aliaga Vera and Ana María Gómez Martínez and Gonzalo Pajares Martínsanz and Martín Montalvo Martínez and José Miguel Guerrero Hernández and Javier Dormido Canto and Salvador Miguel Hinojosa Cervantes and Pedro Javier Herrera Caro",
+        "year": 2019,
+        "venue": "",
+        "citations": 0,
+        "link": "https://docta.ucm.es/bitstreams/c298227f-f268-49ec-a10f-f16c85e5269e/download"
+      },
+      {
+        "title": "Image Segmentation with Minimum Cross Entropy",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_10"
+      },
+      {
+        "title": "Contextual Information in Image Thresholding",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_15"
+      },
+      {
+        "title": "Image Segmentation by Gaussian Mixture",
+        "authors": "Diego Oliva and Mohamed Abd Elaziz and Salvador Hinojosa",
+        "year": 2019,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-12931-6_12"
+      },
+      {
+        "title": "Refuerzo del proceso enseñanza/aprendizaje por la investigación aplicada al sector productivo",
+        "authors": "Gonzalo Pajares Martínsanz and Martín Montalvo Martínez and José Miguel Guerrero Hernández and Marcos Miguel García Toledo and Yerania Campos Silvestre and Salvador Miguel Hinojosa Cervantes and Pedro Javier Herrera Caro and Luis Emmi and Raúl Correal Tezanos",
+        "year": 2017,
+        "venue": "",
+        "citations": 0,
+        "link": "https://docta.ucm.es/entities/publication/f9aef65c-c520-4cf7-922a-bb77cb656670"
+      },
+      {
+        "title": "A Comparison of Evolutionary Computation Techniques for IIR Model Identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Salvador Hinojosa and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2014,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.academia.edu/download/35831679/827206-IIR.pdf"
+      },
+      {
+        "title": "OBF-Psychiatric, a motor activity dataset of patients diagnosed with major depression, schizophrenia, and aDHD",
+        "authors": "Salvador Hinojosa and Gilberto Ochoa-Ruiz and Jan O Berle and Wenche Førland and Kristin Mjeldheim and Ketil Joachim Oedegaard and Petter Jakobsen",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://search.proquest.com/openview/bc6661f03f7d7a6e19747cd6f263b8c8/1?pq-origsite=gscholar&cbl=2041912"
+      },
+      {
+        "title": "Fuzzy simheuristics: solving optimization problems under stochastic and uncertainty scenarios",
+        "authors": "Diego Alberto Oliva Navarro and Pedro Jesús Copado Méndez and Salvador Hinojosa and Javier Panadero Martínez and Daniel Riera Terrén and Ángel Alejandro Juan Pérez",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": ""
+      }
+    ]
+  },
+  "jorge": {
+    "profile": {
+      "name": "Jorge Gálvez",
+      "affiliation": "Universidad de Guadalajara",
+      "interests": [
+        "Evolutionary Computation Algorithms",
+        "Computer Vision",
+        "Artificial Intelligence",
+        "Applied Mathematics"
+      ],
+      "total_citations": 1650,
+      "h_index": 21,
+      "i10_index": 30,
+      "scholar_url": "https://scholar.google.com/citations?user=bX344o8AAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=bX344o8AAAAJ&citpid=2"
+    },
+    "publications": [
+      {
+        "title": "Histogram Equalization Variants as Optimization Problems: A Review: KG Dhal et al.",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Swarnajit Ray and Jorge Gálvez and Sanjoy Das",
+        "year": 2021,
+        "venue": "",
+        "citations": 224,
+        "link": "https://link.springer.com/article/10.1007/s11831-020-09425-1"
+      },
+      {
+        "title": "Cross entropy based thresholding for magnetic resonance brain images using Crow Search Algorithm",
+        "authors": "Diego Oliva and Salvador Hinojosa and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2017,
+        "venue": "",
+        "citations": 210,
+        "link": "https://www.sciencedirect.com/science/article/pii/S095741741730132X"
+      },
+      {
+        "title": "Nature-inspired optimization algorithms and their application in multi-thresholding image segmentation.",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Swarnajit Ray and Jorge Galvez and Sanjoy Das",
+        "year": 2020,
+        "venue": "",
+        "citations": 127,
+        "link": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=11343060&AN=143454622&h=9xS5zmiDmDIRbjR2hbNjjshr2GcGUrJnbZNLGdv5erHxK1hIBxk8LpBwcjV6Aok%2BrXcyDrHO%2Fvpkrc0S7tk4jg%3D%3D&crl=c"
+      },
+      {
+        "title": "An improved crow search algorithm applied to energy problems",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Omar Avalos and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldivar",
+        "year": 2018,
+        "venue": "",
+        "citations": 123,
+        "link": "https://www.mdpi.com/1996-1073/11/3/571"
+      },
+      {
+        "title": "A comparison of evolutionary computation techniques for IIR model identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Salvador Hinojosa and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2014,
+        "venue": "",
+        "citations": 72,
+        "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2014/827206"
+      },
+      {
+        "title": "Randomly attracted rough firefly algorithm for histogram based fuzzy image clustering",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Swarnajit Ray and Jorge Gálvez",
+        "year": 2021,
+        "venue": "",
+        "citations": 71,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705121000770"
+      },
+      {
+        "title": "Acute lymphoblastic leukemia image segmentation driven by stochastic fractal search",
+        "authors": "Krishna Gopal Dhal and Jorge Gálvez and Swarnajit Ray and Arunita Das and Sanjoy Das",
+        "year": 2020,
+        "venue": "",
+        "citations": 65,
+        "link": "https://link.springer.com/article/10.1007/s11042-019-08417-z"
+      },
+      {
+        "title": "Improving multi-criterion optimization with chaos: a novel multi-objective chaotic crow search algorithm",
+        "authors": "Salvador Hinojosa and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Omar Avalos and Jorge Gálvez",
+        "year": 2018,
+        "venue": "",
+        "citations": 65,
+        "link": "https://link.springer.com/article/10.1007/s00521-017-3251-x"
+      },
+      {
+        "title": "A new metaheuristic optimization methodology based on fuzzy logic",
+        "authors": "Margarita Arimatea Díaz-Cortés and Erik Cuevas and Jorge Gálvez and Octavio Camarena",
+        "year": 2017,
+        "venue": "",
+        "citations": 43,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1568494617305203"
+      },
+      {
+        "title": "Flower pollination algorithm for multimodal optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Omar Avalos",
+        "year": 2017,
+        "venue": "",
+        "citations": 37,
+        "link": "https://link.springer.com/article/10.2991/ijcis.2017.10.1.42"
+      },
+      {
+        "title": "El pase de visita docente asistencial",
+        "authors": "Alicia Alvarez Rodríguez and Jorge Luis Gallardo Gálvez",
+        "year": 2000,
+        "venue": "",
+        "citations": 37,
+        "link": "https://medimay.sld.cu/index.php/rcmh/article/download/46/81"
+      },
+      {
+        "title": "Paddy disease classification study: a deep convolutional neural network approach",
+        "authors": "Mainak Deb and Krishna Gopal Dhal and Ranjan Mondal and Jorge Gálvez",
+        "year": 2021,
+        "venue": "",
+        "citations": 36,
+        "link": "https://link.springer.com/article/10.3103/S1060992X2104007X"
+      },
+      {
+        "title": "Toward the modification of flower pollination algorithm in clustering-based image segmentation",
+        "authors": "Krishna Gopal Dhal and Jorge Gálvez and Sanjoy Das",
+        "year": 2020,
+        "venue": "",
+        "citations": 33,
+        "link": "https://link.springer.com/article/10.1007/s00521-019-04585-z"
+      },
+      {
+        "title": "Cauchy with whale optimizer based eagle strategy for multi-level color hematology image segmentation",
+        "authors": "Swarnajit Ray and Arunita Das and Krishna Gopal Dhal and Jorge Galvez and Prabir Kumar Naskar",
+        "year": 2021,
+        "venue": "",
+        "citations": 32,
+        "link": "https://link.springer.com/article/10.1007/s00521-020-05368-7"
+      },
+      {
+        "title": "An overview on nature-inspired optimization algorithms and their possible application in image processing domain",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Jorge Gálvez and Swarnajit Ray and Sanjoy Das",
+        "year": 2020,
+        "venue": "",
+        "citations": 32,
+        "link": "https://link.springer.com/article/10.1134/S1054661820040100"
+      },
+      {
+        "title": "A hybrid optimization approach based on clustering and chaotic sequences",
+        "authors": "Jorge Gálvez and Erik Cuevas and Héctor Becerra and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 32,
+        "link": "https://link.springer.com/article/10.1007/s13042-019-00979-6"
+      },
+      {
+        "title": "Induction motor parameter identification using a gravitational search algorithm",
+        "authors": "Omar Avalos and Erik Cuevas and Jorge Gálvez",
+        "year": 2016,
+        "venue": "",
+        "citations": 30,
+        "link": "https://www.mdpi.com/2073-431X/5/2/6"
+      },
+      {
+        "title": "Histogram-based fast and robust image clustering using stochastic fractal search and morphological reconstruction",
+        "authors": "Arunita Das and Krishna Gopal Dhal and Swarnajit Ray and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 28,
+        "link": "https://link.springer.com/article/10.1007/s00521-021-06610-6"
+      },
+      {
+        "title": "An analytical review on rough set based image clustering",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Swarnajit Ray and Kaustav Sarkar and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 26,
+        "link": "https://link.springer.com/article/10.1007/s11831-021-09629-z"
+      },
+      {
+        "title": "An optimization algorithm guided by a machine learning approach",
+        "authors": "Erik Cuevas and Jorge Galvez",
+        "year": 2019,
+        "venue": "",
+        "citations": 23,
+        "link": "https://link.springer.com/article/10.1007/s13042-018-00915-0"
+      },
+      {
+        "title": "Contrast enhancement in images by homomorphic filtering and cluster-chaotic optimization",
+        "authors": "Ángel Chavarín and Erik Cuevas and Omar Avalos and Jorge Gálvez and Marco Perez-Cisneros",
+        "year": 2023,
+        "venue": "",
+        "citations": 22,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10155449/"
+      },
+      {
+        "title": "Unassisted thresholding based on multi-objective evolutionary algorithms",
+        "authors": "Salvador Hinojosa and Omar Avalos and Diego Oliva and Erik Cuevas and Gonzalo Pajares and Daniel Zaldivar and Jorge Gálvez",
+        "year": 2018,
+        "venue": "",
+        "citations": 21,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705118303356"
+      },
+      {
+        "title": "A new metaheuristic approach based on agent systems principles",
+        "authors": "Erik Cuevas and Jorge Gálvez and Karla Avila and Miguel Toski and Vahid Rafe",
+        "year": 2020,
+        "venue": "",
+        "citations": 19,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1877750320305421"
+      },
+      {
+        "title": "Fuzzy multi-level color satellite image segmentation using nature-inspired optimizers: a comparative study",
+        "authors": "Krishna Gopal Dhal and Swarnajit Ray and Arunita Das and Jorge Gálvez and Sanjoy Das",
+        "year": 2019,
+        "venue": "",
+        "citations": 18,
+        "link": "https://link.springer.com/article/10.1007/s12524-019-01005-6"
+      },
+      {
+        "title": "Recent metaheuristics algorithms for parameter identification",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 17,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-28917-1.pdf"
+      },
+      {
+        "title": "Parameter estimation for chaotic fractional systems by using the locust search algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2017,
+        "venue": "",
+        "citations": 15,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S1405-55462017000200369&script=sci_arttext"
+      },
+      {
+        "title": "Evolutionary-Mean shift algorithm for dynamic multimodal function optimization",
+        "authors": "Erik Cuevas and Jorge Gálvez and Miguel Toski and Karla Avila",
+        "year": 2021,
+        "venue": "",
+        "citations": 14,
+        "link": "https://www.sciencedirect.com/science/article/pii/S1568494621008024"
+      },
+      {
+        "title": "Robust clustering routing method for wireless sensor networks considering the Locust search scheme",
+        "authors": "Alma Rodríguez and Marco Pérez-Cisneros and Julio C Rosas-Caro and Carolina Del-Valle-Soto and Jorge Gálvez and Erik Cuevas",
+        "year": 2021,
+        "venue": "",
+        "citations": 14,
+        "link": "https://www.mdpi.com/1996-1073/14/11/3019"
+      },
+      {
+        "title": "Kernel recursive least square approach for power system harmonic estimation",
+        "authors": "Omar Avalos and Erik Cuevas and Héctor G Becerra and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldívar",
+        "year": 2021,
+        "venue": "",
+        "citations": 14,
+        "link": "https://www.tandfonline.com/doi/abs/10.1080/15325008.2021.1908457"
+      },
+      {
+        "title": "Fitness based weighted flower pollination algorithm with mutation strategies for image enhancement",
+        "authors": "Arunita Das and Krishna Gopal Dhal and Swarnajit Ray and Jorge Galvez and Sanjoy Das",
+        "year": 2022,
+        "venue": "",
+        "citations": 10,
+        "link": "https://link.springer.com/article/10.1007/s11042-022-12879-z"
+      },
+      {
+        "title": "Optimizing trigger timing in minimal ovarian stimulation for in vitro fertilization using machine learning models with random search hyperparameter tuning",
+        "authors": "Nayeli Areli Pérez-Padilla and Rodolfo Garcia-Sanchez and Omar Avalos and Jorge Gálvez and Minglei Bian and Liang Yu and Yimin Shu and Ming Feng and Frank D Yelian",
+        "year": 2024,
+        "venue": "",
+        "citations": 9,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0010482524009417"
+      },
+      {
+        "title": "Fuzzy logic based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 9,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_6"
+      },
+      {
+        "title": "A reactive model based on neighborhood consensus for continuous optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Salvador Hinojosa and Omar Avalos and Marco Pérez-Cisneros",
+        "year": 2019,
+        "venue": "",
+        "citations": 8,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417418307802"
+      },
+      {
+        "title": "Electromagnetism-like mechanism with collective animal behavior for multimodal optimization",
+        "authors": "Jorge Gálvez and Erik Cuevas and Omar Avalos and Diego Oliva and Salvador Hinojosa",
+        "year": 2018,
+        "venue": "",
+        "citations": 8,
+        "link": "https://link.springer.com/article/10.1007/s10489-017-1090-1"
+      },
+      {
+        "title": "An Integrated Process Planning and Scheduling problem solved from an adaptive multi-objective perspective",
+        "authors": "Eduardo H Haro and Omar Avalos and Jorge Gálvez and Octavio Camarena",
+        "year": 2024,
+        "venue": "",
+        "citations": 7,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0278612524001146"
+      },
+      {
+        "title": "IIR system identification using several optimization techniques: a review analysis",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_5"
+      },
+      {
+        "title": "Whale optimizer-based clustering for breast histopathology image segmentation",
+        "authors": "Swarnajit Ray and Arunita Das and Krishna Gopal Dhal and Jorge Gálvez and Prabir Kumar Naskar",
+        "year": 2022,
+        "venue": "",
+        "citations": 7,
+        "link": "https://www.igi-global.com/article/whale-optimizer-based-clustering-for-breast-histopathology-image-segmentation/302611"
+      },
+      {
+        "title": "Comparison of circular symmetric low-pass digital iir filter design using evolutionary computation techniques",
+        "authors": "Omar Avalos and Erik Cuevas and Jorge Gálvez and Essam H Houssein and Kashif Hussain",
+        "year": 2020,
+        "venue": "",
+        "citations": 7,
+        "link": "https://www.mdpi.com/2227-7390/8/8/1226"
+      },
+      {
+        "title": "An enhanced crow search algorithm applied to energy approaches",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_3"
+      },
+      {
+        "title": "A novel fuzzy logic-based improved cuckoo search algorithm",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 6,
+        "link": "https://www.igi-global.com/article/a-novel-fuzzy-logic-based-improved-cuckoo-search-algorithm/292516"
+      },
+      {
+        "title": "A comparative study of evolutionary computation techniques for solar cells parameter estimation",
+        "authors": "Omar Avalos and Erik Cuevas and Arturo Valdivia-González and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldívar and Diego Oliva",
+        "year": 2019,
+        "venue": "",
+        "citations": 6,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S1405-55462019000100231&script=sci_arttext&tlng=en"
+      },
+      {
+        "title": "A novel optimization approach based on unstructured evolutionary game theory",
+        "authors": "Héctor Escobar-Cuevas and Erik Cuevas and Jorge Gálvez and Miguel Toski",
+        "year": 2024,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0378475423005347"
+      },
+      {
+        "title": "Bio-inspired algorithms",
+        "authors": "Fernando Wario and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.sciencedirect.com/science/article/pii/B9780128201251000233"
+      },
+      {
+        "title": "A mean shift segmentation scheme using several pixel characteristics",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos and Ángel Chavarin",
+        "year": 2021,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.sciencedirect.com/science/article/pii/S004579062100046X"
+      },
+      {
+        "title": "Gravitational search algorithm for non-linear system identification using ANFIS-Hammerstein approach",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 5,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_5"
+      },
+      {
+        "title": "Remote sensing imagery segmentation based on multi-objective optimization algorithms",
+        "authors": "Salvador Hinojosa and Omar Avalos and Jorge Gálvez and Diego Oliva and Erik Cuevas and Marco Pérez-Cisneros",
+        "year": 2018,
+        "venue": "",
+        "citations": 5,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8625215/"
+      },
+      {
+        "title": "Knowledge-based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 4,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_8"
+      },
+      {
+        "title": "Comparison of solar cells parameters estimation using several optimization algorithms",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 4,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_4"
+      },
+      {
+        "title": "Machine Learning and Metaheuristic Computation",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2024,
+        "venue": "",
+        "citations": 3,
+        "link": "https://books.google.com/books?hl=en&lr=&id=HXkvEQAAQBAJ&oi=fnd&pg=PP15&dq=info:TT8SBxLExXQJ:scholar.google.com&ots=uRHdoA4oxU&sig=-YjWnIimveB7tGfvsDWdxyrILus"
+      },
+      {
+        "title": "Analysis and comparison of metaheuristics",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2023,
+        "venue": "",
+        "citations": 3,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-031-20105-9.pdf"
+      },
+      {
+        "title": "A competitive memory paradigm for multimodal optimization driven by clustering and chaos",
+        "authors": "Jorge Gálvez and Erik Cuevas and Krishna Gopal Dhal",
+        "year": 2020,
+        "venue": "",
+        "citations": 3,
+        "link": "https://www.mdpi.com/2227-7390/8/6/934"
+      },
+      {
+        "title": "Fundamental machine learning methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 2,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753105/"
+      },
+      {
+        "title": "A novel hybrid search strategy for evolutionary fuzzy optimization approach",
+        "authors": "Héctor Escobar-Cuevas and Erik Cuevas and Jorge Gálvez and Karla Avila",
+        "year": 2024,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/article/10.1007/s00521-023-09161-0"
+      },
+      {
+        "title": "Resultados del tratamiento quirúrgico del varicocele causando infertilidad masculina",
+        "authors": "Jorge Luis Gallardo Gálvez",
+        "year": 1999,
+        "venue": "",
+        "citations": 2,
+        "link": "https://medimay.sld.cu/index.php/rcmh/article/download/5/5/10"
+      },
+      {
+        "title": "Main Metaheuristic Techniques",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 1,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753124/"
+      },
+      {
+        "title": "Multi-Circle Detection Guided by Multimodal Optimization Scheme",
+        "authors": "Jorge Gálvez and Erik Cuevas and David Eliel Bocanegra Michel and Alma Rodríguez and Marco Antonio Pérez-Cisneros",
+        "year": 2023,
+        "venue": "",
+        "citations": 1,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10108989/"
+      },
+      {
+        "title": "Fundamentals of metaheuristic computation",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_1"
+      },
+      {
+        "title": "Fractional-order estimation using via locust search algorithm",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_6"
+      },
+      {
+        "title": "A Comparative Approach for Two-Dimensional Digital IIR Filter Design Applying Different Evolutionary Computational Techniques",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_2"
+      },
+      {
+        "title": "Cauchy with whale optimizer based eagle strategy for multi-level color hematology image segmentation",
+        "authors": "Ray Swarnajit and Das Arunita and Dhal Krishna Gopal and Jorge Gálvez and Prabir Kumar Naskar",
+        "year": 2021,
+        "venue": "",
+        "citations": 1,
+        "link": "https://search.proquest.com/openview/4b43952c9f90aa0ba75c0a48329ca581/1?pq-origsite=gscholar&cbl=2043988"
+      },
+      {
+        "title": "Linear Regression Techniques for Car Accident Prediction",
+        "authors": "Miguel Islas Toski and Karla Avila-Cardenas and Jorge Gálvez",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-40977-7_12"
+      },
+      {
+        "title": "Image thresholding with metaheuristic algorithms for cerebral injuries",
+        "authors": "Ángel Chavarin and Jorge Gálvez and Omar Avalos",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-40977-7_20"
+      },
+      {
+        "title": "Neighborhood based optimization algorithm",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_7"
+      },
+      {
+        "title": "Optimization Techniques in Parameters Setting for Induction Motor",
+        "authors": "Erik Cuevas and Jorge Gálvez and Omar Avalos",
+        "year": 2019,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-28917-1_2"
+      },
+      {
+        "title": "Permanencia en vivero del acodo aéreo de Myrciaria dubia “camu camu” y su efecto en la supervivencia en campo definitivo",
+        "authors": "Andrés Fernández and Jorge Gálvez and Sixto Imán and Sergio Pinedo and Miguel Pérez",
+        "year": 2013,
+        "venue": "",
+        "citations": 1,
+        "link": "http://ojs.ucp.edu.pe/index.php/cienciaamazonica/article/view/47"
+      },
+      {
+        "title": "A Comparison of Evolutionary Computation Techniques for Parameter Estimation of Chaotic Systems",
+        "authors": "Jorge Gálvez and Gustavo R Hernández and Omar Avalos and Angel Casas-Ordaz and Marco Perez-Cinseros and Diego Oliva",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.icck.org/article/abs/tsel.2025.913117"
+      },
+      {
+        "title": "Control Crisis in Financial Systems with Dynamic Complex Network Approach",
+        "authors": "Hugo G Venegas and Alejandra Ibarra and Pedro M Gomez and Eduardo Mendez-Palos and Jorge Galvez and Jesus G Alvarez and Alma Y Alanis",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.mdpi.com/2227-7390/13/24/3922"
+      },
+      {
+        "title": "Identification of foraging-related cues in beehive sound activity using machine learning methods: D. Bocanegra et al.",
+        "authors": "David Bocanegra and Jorge Galvez and Nayan Di and Fanglin Liu and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/article/10.1007/s13592-025-01218-4"
+      },
+      {
+        "title": "Modified Soft Margin Optimal Hyperplane Algorithm for Support Vector Machines Applied to Fault Patterns and Disease Diagnosis",
+        "authors": "Mario Antonio Ruz Canul and Jose A Ruz-Hernandez and Alma Y Alanis and Juan Carlos Gonzalez Gomez and Jorge Gálvez",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.mdpi.com/2073-8994/17/10/1749"
+      },
+      {
+        "title": "Mango Leaf Disease Classification using Deep Learning: A Comprehensive Survey",
+        "authors": "Rebika Rai and Arunita Das and Krishna Gopal Dhal and Buddhadev Sasmal and Jorge Galvez",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.researchgate.net/profile/Krishna-Gopal-Dhal/publication/392017221_Mango_Leaf_Disease_Classification_using_Deep_Learning_A_Comprehensive_Survey/links/683090e0df0e3f544f583b08/Mango-Leaf-Disease-Classification-using-Deep-Learning-A-Comprehensive-Survey.pdf"
+      },
+      {
+        "title": "Metaheuristic Techniques for Fine‐Tuning Parameter of Complex Systems",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753120/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Modifying the Search Strategy",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753125/"
+      },
+      {
+        "title": "Metaheuristic Methods for Dimensional Reduction",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753112/"
+      },
+      {
+        "title": "Techniques of Machine Learning Mixed with Metaheuristic Methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753128/"
+      },
+      {
+        "title": "Metaheuristic Methods for Clustering",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753117/"
+      },
+      {
+        "title": "Metaheuristic Methods for Regression",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753116/"
+      },
+      {
+        "title": "Metaheuristic Methods for Classification",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753106/"
+      },
+      {
+        "title": "Fundamentals of Machine Learning",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753126/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Producing Metaheuristic Operators",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753104/"
+      },
+      {
+        "title": "IMPROVING OVULATION TRIGGER TIMING WITH ARTIFICIAL INTELLIGENCE (AI) TO INCREASE FROZEN EMBRYO YIELD DURING OVARIAN STIMULATION CYCLES",
+        "authors": "Rodolfo Garcia Sanchez and Nayeli Perez Padilla and Frank D Yelian and Omar Avalos and Jorge Galvez and Minglei Bian and Liang Yu and Yimin Shu and Ming Feng",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.fertstert.org/article/S0015-0282(24)00799-4/abstract"
+      },
+      {
+        "title": "A novel Histogram Image Clustering Approach using Enhanced Firefly Algorithm with K-means and expanded exploitation of Aquila Optimizer",
+        "authors": "Krishna Gopal Dhal and Arunita Das and Jorge Galvez and Ruba Abu Khurma and Mohd Asif Shah and Saurav Mallik",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.researchsquare.com/article/rs-4670439/latest"
+      },
+      {
+        "title": "Identifying foraging spatial cues in beehive sound activity using machine learning methods",
+        "authors": "David Bocanegra and Jorge Galvez and Nayan Di and Fanglin Liu and Fernando Wario",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.biorxiv.org/content/10.1101/2024.07.08.602596.abstract"
+      },
+      {
+        "title": "Online Neural-Detection of False Data Injection Attacks on Financial Time Series",
+        "authors": "Alma Y Alanis and Oscar D Sanchez and Alejandra Ibarra and Eduardo Mendez and Jorge D Sanchez and Jorge Galvez",
+        "year": 2023,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10371973/"
+      },
+      {
+        "title": "Comparison of Metaheuristics for Chaotic Systems Estimation",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_3"
+      },
+      {
+        "title": "Comparison of Metaheuristics Techniques and Agent-Based Approaches",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_8"
+      },
+      {
+        "title": "Comparison of Optimization Techniques for Solar Cells Parameter Identification",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_7"
+      },
+      {
+        "title": "Comparison Study of Novel Evolutionary Algorithms for Elliptical Shapes in Images",
+        "authors": "Erik Cuevas and Omar Avalos and Jorge Gálvez",
+        "year": 2022,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-20105-9_4"
+      },
+      {
+        "title": "Robust Clustering Routing Method for Wireless Sensor Networks Considering the Locust Search Scheme",
+        "authors": "Marco Pérez-Cisneros and Julio C Rosas-Caro and Carolina Del-Valle Soto and Jorge Gálvez and Erik Cuevas and Alma N Rodríguez-Vázquez",
+        "year": 2021,
+        "venue": "",
+        "citations": 0,
+        "link": "https://rei.iteso.mx/items/d27f6b1e-1f83-43e2-8890-51e555c0cf31"
+      },
+      {
+        "title": "Tratamiento quirúrgico del refllujo venoso espermático. Valor en la profilaxis en la infertilidad masculina.",
+        "authors": "Jorge Luis Gallardo Gálvez",
+        "year": 2013,
+        "venue": "",
+        "citations": 0,
+        "link": "http://revurologia.sld.cu/index.php/rcu/article/view/69"
+      },
+      {
+        "title": "Tratamiento precoz del reflujo venoso espermático",
+        "authors": "Jorge Luis Gallardo Galvez",
+        "year": 2001,
+        "venue": "",
+        "citations": 0,
+        "link": "https://medimay.sld.cu/index.php/rcmh/article/view/54"
+      },
+      {
+        "title": "A Review on Integrating Photogrammetry and Deep Learning for Semantic Segmentation Applications",
+        "authors": "Jorge Gálvez and Heriberto Zapata and Omar Avalos and Nayeli Pérez-Padilla and Victor García",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://astraeditorialshop.com/wp-content/uploads/2025/11/3_A-Review-on-Integrating.pdf"
+      },
+      {
+        "title": "Multispectral Image-Based Binary Classification of Avocado Leaves Vegetative Health Using Vegetatiton Indices and Convolutional Neural Networks",
+        "authors": "Kevin B Carbajal and Alma Yolanda Alanis García and Hamilton Oliveira and Jorge Gálvez",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://astraeditorialshop.com/archivo-doi/emerging-trajectories/multispectral-image-based-binary-classification-of/"
+      },
+      {
+        "title": "Dr. Juan Carlos Garcia Sierra",
+        "authors": "Elogio del Dr Eugenio Torroella Mata",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://especialidades.sld.cu/cirugia/author/cirured/page/12/"
+      },
+      {
+        "title": "CONTRAST ENHANCEMENT IN GRAYSCALE AND COLOR IMAGES BY HOMOMORPHIC FILTERING AND CLUSTER-CHAOTIC OPTIMIZATION (CCO)",
+        "authors": "Ángel Chavarín and Omar Avalos and Jorge Gálvez and Fernando Wario and Nayeli Pérez",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://research.latinxinai.org/papers/cvpr/2023/pdf/Angel_Chavarin.pdf"
+      }
+    ]
+  },
+  "fernando": {
+    "profile": {
+      "name": "Fernando Wario Vázquez",
+      "affiliation": "Institute of Cognitive Sciences and Technologies - CNR Italy",
+      "interests": [
+        "computer vision",
+        "computational ethology",
+        "deep learning",
+        "machine learning",
+        "swarm intelligence"
+      ],
+      "total_citations": 497,
+      "h_index": 8,
+      "i10_index": 8,
+      "scholar_url": "https://scholar.google.com/citations?user=yabiCf8AAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=yabiCf8AAAAJ&citpid=2"
+    },
+    "publications": [
+      {
+        "title": "Automatic methods for long-term tracking and the detection and decoding of communication dances in honeybees",
+        "authors": "Fernando Wario and Benjamin Wild and Margaret J Couvillon and Raúl Rojas and Tim Landgraf",
+        "year": 2015,
+        "venue": "",
+        "citations": 110,
+        "link": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2015.00103/full"
+      },
+      {
+        "title": "Tracking all members of a honey bee colony over their lifetime using learned models of correspondence",
+        "authors": "Franziska Boenisch and Benjamin Rosemann and Benjamin Wild and David Dormagen and Fernando Wario and Tim Landgraf",
+        "year": 2018,
+        "venue": "",
+        "citations": 85,
+        "link": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00035/full"
+      },
+      {
+        "title": "Fast algorithm for multiple-circle detection on images using learning automata",
+        "authors": "Erik Cuevas and Fernando Wario and Valentın Osuna-Enciso and Daniel Zaldivar and Marco Pérez-Cisneros",
+        "year": 2012,
+        "venue": "",
+        "citations": 68,
+        "link": "https://digital-library.theiet.org/doi/abs/10.1049/iet-ipr.2010.0499"
+      },
+      {
+        "title": "Automatic detection and decoding of honey bee waggle dances",
+        "authors": "Fernando Wario and Benjamin Wild and Raúl Rojas and Tim Landgraf",
+        "year": 2017,
+        "venue": "",
+        "citations": 66,
+        "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0188626"
+      },
+      {
+        "title": "Automatic multiple circle detection based on artificial immune systems",
+        "authors": "Erik Cuevas and Valentín Osuna-Enciso and Fernando Wario and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2012,
+        "venue": "",
+        "citations": 56,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417411010256"
+      },
+      {
+        "title": "Circle detection on images using learning automata",
+        "authors": "Erik Cuevas and Fernando Wario and Daniel Zaldivar and Marco Pérez-Cisneros",
+        "year": 2013,
+        "venue": "",
+        "citations": 38,
+        "link": "https://digital-library.theiet.org/doi/abs/10.1049/iet-cvi.2010.0226"
+      },
+      {
+        "title": "Soundscape indices: new features for classifying beehive audio samples",
+        "authors": "Muhammad Zahid Sharif and Fernando Wario and Nayan Di and Renjie Xue and Fanglin Liu",
+        "year": 2020,
+        "venue": "",
+        "citations": 35,
+        "link": "http://ojs3.uefs.br/index.php/sociobiology/article/view/5860"
+      },
+      {
+        "title": "An accurate Cluster chaotic optimization approach for digital medical image segmentation",
+        "authors": "Omar Avalos and Ernesto Ayala and Fernando Wario and Marco Pérez-Cisneros",
+        "year": 2021,
+        "venue": "",
+        "citations": 11,
+        "link": "https://link.springer.com/article/10.1007/s00521-021-05771-8"
+      },
+      {
+        "title": "Machine learning reveals the waggle drift’s role in the honey bee dance communication system",
+        "authors": "David M Dormagen and Benjamin Wild and Fernando Wario and Tim Landgraf",
+        "year": 2023,
+        "venue": "",
+        "citations": 7,
+        "link": "https://academic.oup.com/pnasnexus/article-abstract/2/9/pgad275/7251052"
+      },
+      {
+        "title": "Bio-inspired Algorithms",
+        "authors": "Fernando Wario and Omar Avalos and Jorge Gálvez",
+        "year": 2021,
+        "venue": "",
+        "citations": 5,
+        "link": "https://www.sciencedirect.com/science/article/pii/B9780128201251000233"
+      },
+      {
+        "title": "Machine Learning and Metaheuristic Computation",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2024,
+        "venue": "",
+        "citations": 3,
+        "link": "https://books.google.com/books?hl=en&lr=&id=HXkvEQAAQBAJ&oi=fnd&pg=PP15&dq=info:TT8SBxLExXQJ:scholar.google.com&ots=uRHdoA4pCW&sig=B0LzEplPOplqibnT0dcQEpWLYEc"
+      },
+      {
+        "title": "A computer vision based system for the automatic analysis of social networks in honey bee colonies",
+        "authors": "Fernando Wario",
+        "year": 2017,
+        "venue": "",
+        "citations": 3,
+        "link": "https://scholar.google.com/scholar?cluster=16252201320266554504&hl=en&oi=scholarr"
+      },
+      {
+        "title": "Segmentación y detección de glóbulos blancos en imágenes usando Sistemas Inmunes Artificiales",
+        "authors": "Erik Cuevas and Valentín Osuna-Enciso and Diego Oliva and Fernando Wario and Daniel Zaldivar",
+        "year": 2010,
+        "venue": "",
+        "citations": 3,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S0188-95322010000200004&script=sci_arttext"
+      },
+      {
+        "title": "Fundamental machine learning methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 2,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753105/"
+      },
+      {
+        "title": "Visual registration and tracking for traffic monitoring",
+        "authors": "Sabrina Vega-Maldonado and Fernando Wario and Jesús Arámburo-Lizárraga and Marco Perez-Cisneros and Marco Cedano-Olvera",
+        "year": 2015,
+        "venue": "",
+        "citations": 2,
+        "link": "https://ieeexplore.ieee.org/abstract/document/7366216/"
+      },
+      {
+        "title": "Main Metaheuristic Techniques",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 1,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753124/"
+      },
+      {
+        "title": "Motion dynamics of foragers in honey bee colonies",
+        "authors": "Fernando Wario and Benjamin Wild and David Dormagen and Tim Landgraf and Vito Trianni",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-60376-2_16"
+      },
+      {
+        "title": "Detección de primitivas circulares usando un algoritmo inspirado en el electromagnetismo",
+        "authors": "E Cuevas and D Oliva and V Osuna-Enciso and F Wario",
+        "year": 2011,
+        "venue": "",
+        "citations": 1,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S1405-77432011000400011&script=sci_abstract&tlng=pt"
+      },
+      {
+        "title": "Identification of foraging-related cues in beehive sound activity using machine learning methods: D. Bocanegra et al.",
+        "authors": "David Bocanegra and Jorge Galvez and Nayan Di and Fanglin Liu and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/article/10.1007/s13592-025-01218-4"
+      },
+      {
+        "title": "Metaheuristic Techniques for Fine‐Tuning Parameter of Complex Systems",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753120/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Modifying the Search Strategy",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753125/"
+      },
+      {
+        "title": "Metaheuristic Methods for Dimensional Reduction",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753112/"
+      },
+      {
+        "title": "Techniques of Machine Learning Mixed with Metaheuristic Methods",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753128/"
+      },
+      {
+        "title": "Metaheuristic Methods for Clustering",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753117/"
+      },
+      {
+        "title": "Metaheuristic Methods for Regression",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753116/"
+      },
+      {
+        "title": "Metaheuristic Methods for Classification",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753106/"
+      },
+      {
+        "title": "Fundamentals of Machine Learning",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753126/"
+      },
+      {
+        "title": "Techniques of Machine Learning for Producing Metaheuristic Operators",
+        "authors": "Erik Cuevas and Jorge Galvez and Omar Avalos and Fernando Wario",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://ieeexplore.ieee.org/abstract/document/10753104/"
+      },
+      {
+        "title": "Inteligencia Artificial en la Academia: Oportunidades y Desafíos",
+        "authors": "Fernando Wario Vazquez and Ricardo Ramírez Romero",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://scholar.google.com/scholar?cluster=5948641676855054668&hl=en&oi=scholarr"
+      },
+      {
+        "title": "Strong leaders don’t cheat: an evolutionary appraisal of population heterogeneity and leadership",
+        "authors": "Carlo Longhi and Luis A Martinez-Vaquero and Fernando Wario Vázquez and Vito Trianni",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://direct.mit.edu/isal/proceedings-abstract/isal2024/36/123440"
+      },
+      {
+        "title": "Identifying foraging spatial cues in beehive sound activity using machine learning methods",
+        "authors": "David Bocanegra and Jorge Galvez and Nayan Di and Fanglin Liu and Fernando Wario",
+        "year": 2024,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.biorxiv.org/content/10.1101/2024.07.08.602596.abstract"
+      },
+      {
+        "title": "An Agent-Search Strategy for Contrast Enhancement in Medical Images",
+        "authors": "Nayeli Pérez and Ángel Chavarín and Fernando Wario and Jorge Galvez and Omar Avalos",
+        "year": 2023,
+        "venue": "",
+        "citations": 0,
+        "link": ""
+      },
+      {
+        "title": "Contrast Enhancement in Infrared and Color Images by Homomorphic Filtering and Cluster-Chaotic Optimization (CCO)",
+        "authors": "Ángel Chavarín and Omar Avalos and Jorge Gálvez and Fernando Wario and Nayeli Pérez",
+        "year": 2023,
+        "venue": "",
+        "citations": 0,
+        "link": ""
+      },
+      {
+        "title": "Motion Dynamics of Foragers in Honey",
+        "authors": "Fernando Wario and Benjamin Wild and David Dormagen and Tim Landgraf",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://books.google.com/books?hl=en&lr=&id=Oa8EEAAAQBAJ&oi=fnd&pg=PA203&dq=info:4SXZiy-t0XAJ:scholar.google.com&ots=-q6uhzeN6w&sig=uWSDgFdWl6vE5DRV5xI26lC90e0"
+      },
+      {
+        "title": "Tracking all members of a honey bee colony over their lifetime",
+        "authors": "Franziska Boenisch and Benjamin Rosemann and Benjamin Wild and Fernando Wario and David Dormagen and Tim Landgraf",
+        "year": 2018,
+        "venue": "",
+        "citations": 0,
+        "link": ""
+      },
+      {
+        "title": "Circle Detection Using an Electromagnetism-Inspired Algorithm",
+        "authors": "E Cuevas and D Oliva and V Osuna-Enciso and F Wario",
+        "year": 2012,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.scielo.org.mx/scielo.php?pid=S1405-77432011000400011&script=sci_abstract&tlng=en"
+      }
+    ]
+  },
+  "primitivo": {
+    "profile": {
+      "name": "Primitivo Diaz",
+      "affiliation": "Universidad de Guadalajara",
+      "interests": [
+        "Evolutionary Algorithms",
+        "Metaheuristic",
+        "Machine Learning",
+        "Energy Problems",
+        "Computer Vision"
+      ],
+      "total_citations": 394,
+      "h_index": 8,
+      "i10_index": 7,
+      "scholar_url": "https://scholar.google.com/citations?user=rNlryGoAAAAJ",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=rNlryGoAAAAJ&citpid=4"
+    },
+    "publications": [
+      {
+        "title": "An improved crow search algorithm applied to energy problems",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Omar Avalos and Jorge Gálvez and Salvador Hinojosa and Daniel Zaldivar",
+        "year": 2018,
+        "venue": "",
+        "citations": 123,
+        "link": "https://www.mdpi.com/1996-1073/11/3/571"
+      },
+      {
+        "title": "A swarm approach for improving voltage profiles and reduce power loss on electrical distribution networks",
+        "authors": "Primitivo Díaz and Marco Pérez-Cisneros and Erik Cuevas and Octavio Camarena and Fernando Abraham Fausto Martinez and Adrián González",
+        "year": 2018,
+        "venue": "",
+        "citations": 78,
+        "link": "https://ieeexplore.ieee.org/abstract/document/8457499/"
+      },
+      {
+        "title": "Nonlinear system identification based on ANFIS-Hammerstein model using Gravitational search algorithm",
+        "authors": "Erik Cuevas and Primitivo Díaz and Omar Avalos and Daniel Zaldívar and Marco Pérez-Cisneros",
+        "year": 2018,
+        "venue": "",
+        "citations": 72,
+        "link": "https://link.springer.com/article/10.1007/s10489-017-0969-1"
+      },
+      {
+        "title": "A hybrid method for blood vessel segmentation in images",
+        "authors": "Díaz Primitivo and Rodríguez Alma and Cuevas Erik and Valdivia Arturo and Chavolla Edgar and Pérez-Cisneros Marco and Zaldívar Daniel",
+        "year": 2019,
+        "venue": "",
+        "citations": 26,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0208521619300117"
+      },
+      {
+        "title": "Experimental analysis between exploration and exploitation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 24,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_10"
+      },
+      {
+        "title": "gonzález, m",
+        "authors": "A Díaz and Mc Coy",
+        "year": 2018,
+        "venue": "",
+        "citations": 18,
+        "link": "https://arvidamiddle.net/wp-content/uploads/2024-2025-School-Map.pdf"
+      },
+      {
+        "title": "Improved crow search algorithm for optimal flexible manufacturing process planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Díaz",
+        "year": 2024,
+        "venue": "",
+        "citations": 16,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0957417423017451"
+      },
+      {
+        "title": "Improved Unsupervised Color Segmentation Using a Modified HSV Color Model and a Bagging Procedure in K‐Means++ Algorithm",
+        "authors": "Edgar Chavolla and Arturo Valdivia and Primitivo Diaz and Daniel Zaldivar and Erik Cuevas and Marco A Perez",
+        "year": 2018,
+        "venue": "",
+        "citations": 8,
+        "link": "https://onlinelibrary.wiley.com/doi/abs/10.1155/2018/2786952"
+      },
+      {
+        "title": "Metaheuristic Computation: A Performance Perspective",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2021,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/content/pdf/10.1007/978-3-030-58100-8.pdf"
+      },
+      {
+        "title": "Comparison of recent metaheuristic algorithms for shape detection in images",
+        "authors": "Erik Cuevas and Angel Trujillo and Mario A Navarro and Primitivo Diaz",
+        "year": 2020,
+        "venue": "",
+        "citations": 7,
+        "link": "https://link.springer.com/article/10.2991/ijcis.d.200729.001"
+      },
+      {
+        "title": "ANFIS-Hammerstein model for nonlinear systems identification using GSA",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 6,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_5"
+      },
+      {
+        "title": "Introductory Concepts of Metaheuristic Computation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 3,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_1"
+      },
+      {
+        "title": "An Enhanced Swarm Method Based on the Locust Search Algorithm",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 2,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_2"
+      },
+      {
+        "title": "A Metaheuristic Computation Scheme to Solve Energy Problems",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_4"
+      },
+      {
+        "title": "A Metaheuristic Methodology Based on Fuzzy Logic Principles",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_3"
+      },
+      {
+        "title": "A states of matter search-based scheme to solve the problem of power allocation in plug-in electric cars",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_6"
+      },
+      {
+        "title": "Detection of White Blood Cells with Metaheuristic Computation",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 1,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_9"
+      },
+      {
+        "title": "Optimization of Radial Distribution Networks Through an Improved African Vulture Optimization Algorithm",
+        "authors": "Eduardo H Haro and Mario A Navarro and Primitivo Diaz and Omar Avalos and Eric L Marin",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-78440-8_31"
+      },
+      {
+        "title": "A cluster chaotic optimization for solving power loss and voltage profiles problems on electrical distribution networks",
+        "authors": "Primitivo Diaz and Eduardo H Haro and Omar Avalos and Nayeli Perez",
+        "year": 2025,
+        "venue": "",
+        "citations": 0,
+        "link": "https://www.sciencedirect.com/science/article/pii/S0950705125001923"
+      },
+      {
+        "title": "Locus Search Method for Power Loss Reduction on Distribution Networks",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_7"
+      },
+      {
+        "title": "Blood Vessel and Optic Disc Segmentation Based on a Metaheuristic Method",
+        "authors": "Erik Cuevas and Primitivo Diaz and Octavio Camarena",
+        "year": 2020,
+        "venue": "",
+        "citations": 0,
+        "link": "https://link.springer.com/chapter/10.1007/978-3-030-58100-8_8"
+      },
+      {
+        "title": "Improved Crow Search Algorithm for Optimal Flexible Process Planning",
+        "authors": "Omar Avalos and Eduardo H Haro and Octavio Camarena and Primitivo Diaz",
+        "year": "",
+        "venue": "",
+        "citations": 0,
+        "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4139566"
+      }
+    ]
+  }
+}

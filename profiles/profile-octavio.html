@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dr. José Octavio Camarena Méndez | Academic Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/img/Escudo_UdeG.svg" rel="icon">
+  <style>
+    body { background-color: #f8f9fa; }
+    .profile-header {
+      background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+      color: white;
+      padding: 40px 20px;
+      border-radius: 0 0 30px 30px;
+    }
+    .profile-img {
+      max-width: 180px;
+      border-radius: 50%;
+      border: 5px solid white;
+    }
+    .stat-box {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+    .publication {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+    .publication-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-semibold d-flex align-items-center" href="../index.html">
+        <img 
+          src="../assets/img/CIB-LOGO1.png" 
+          alt="CIBLab Logo"
+          style="height: 75PX; width:auto;"
+        >
+      </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Profiles</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item " href="profile-omar.html">Dr. Omar Avalos Álvarez</a></li>
+            <li><a class="dropdown-item active" href="profile-octavio.html">Dr. José Octavio Camarena Méndez</a></li>
+            <li><a class="dropdown-item" href="profile-salvador.html">Dr. Salvador Miguel Hinojosa Cervantes</a></li>
+            <li><a class="dropdown-item" href="profile-fernando.html">Dr. Fernando Wario Vázquez</a></li>
+            <li><a class="dropdown-item" href="profile-primitivo.html">Dr. Primitivo Emmanuel Díaz Guerrero</a></li>
+            <li><a class="dropdown-item" href="profile-jorge.html">Dr. Jorge de Jesús Gálvez Rodríguez</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="profile-header text-center">
+  <img src="../assets/img/Octavio_Camarena.jpg" class="profile-img mb-3">
+  <h2>Dr. José Octavio Camarena Méndez</h2>
+  <p class="mb-1">Associate Professor</p>
+  <p class="mb-0">Octavio Camarena received the B.S. degree in Electronics with Specialty in Biomedical Instrumentation from the Instituto Tecnológico de Morelia in 2005, the M.Sc. degree in Electronic Engineering and Computation from the University of Guadalajara, Mexico in 2016. Currently, he is a Ph.D. student in Electronics and Computing Sciences (UDG). His interests include the development and implementation of algorithms for the area of robotic vision and metaheuristic optimization algorithms.</p>
+</div>
+
+<div class="container my-5">
+
+  <div class="row text-center mb-5">
+    <div class="col-md-3 mb-3"><div class="stat-box"><h4 id="total-publications">0</h4><p>Publications</p></div></div>
+    <div class="col-md-3 mb-3"><div class="stat-box"><h4 id="total-citations">0</h4><p>Citations</p></div></div>
+    <div class="col-md-3 mb-3"><div class="stat-box"><h4 id="h-index">0</h4><p>H-index</p></div></div>
+    <div class="col-md-3 mb-3"><div class="stat-box"><h4 id="i10-index">0</h4><p>i10-index</p></div></div>
+  </div>
+
+  <h3 class="mb-4">Publications</h3>
+  <div id="publications-list"></div>
+</div>
+
+<script>
+fetch('../publications.json')
+.then(res => res.json())
+.then(data => {
+  const profile = data["octavio"];
+  if (!profile) return;
+
+  document.getElementById("total-publications").textContent = profile.publications.length;
+  document.getElementById("total-citations").textContent = profile.profile.total_citations ?? 0;
+  document.getElementById("h-index").textContent = profile.profile.h_index ?? 0;
+  document.getElementById("i10-index").textContent = profile.profile.i10_index ?? 0;
+
+  const container = document.getElementById("publications-list");
+  profile.publications.forEach(pub => {
+    const div = document.createElement("div");
+    div.className = "publication";
+    div.innerHTML = `
+      <div class="publication-title">${pub.title}</div>
+      <div class="text-muted small">${pub.authors}</div>
+      <div class="text-muted small">${pub.venue || "—"} (${pub.year || "N/A"})</div>
+      <div class="mt-2">
+        <span class="badge bg-secondary">Citations: ${pub.citations}</span>
+        ${pub.link ? `<a href="${pub.link}" target="_blank" class="btn btn-sm btn-outline-primary ms-2">View</a>` : ``}
+      </div>`;
+    container.appendChild(div);
+  });
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
