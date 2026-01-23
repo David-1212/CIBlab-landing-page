@@ -1930,3 +1930,115 @@ body {
   color: #666;
   margin-bottom: 20px;
 }
+/* Netflix-style multi-item carousel */
+.carousel-inner {
+  display: flex;
+}
+
+.carousel-item {
+  flex: 0 0 100%;
+}
+
+.carousel-item .row {
+  flex-wrap: nowrap;
+}
+
+.carousel-item .col-lg-4 {
+  flex: 0 0 33.3333%;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .carousel-item .col-lg-4 {
+    flex: 0 0 50%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+  .carousel-item .col-lg-4 {
+    flex: 0 0 100%;
+  }
+}
+
+#areasCarousel .carousel-item {
+  transition: transform 1.8s ease-in-out !important;
+}
+/* Evita el salto brusco al finalizar */
+#areasCarousel .carousel-inner {
+  overflow: hidden;
+}
+
+/* Mantiene las 3 cards visibles */
+#areasCarousel .carousel-item .row {
+  flex-wrap: nowrap;
+}
+.profile-links a {
+  color: white;
+  font-size: 1.9rem;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.profile-links a:hover {
+  transform: translateY(-4px) scale(1.05);
+  color: #ffc107;
+}
+.profile-links a {
+  font-size: 1.9rem;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+/* ORCID */
+.profile-links a.orcid {
+  color: #A6CE39;
+}
+
+/* Google Scholar */
+.profile-links a.scholar {
+  color: #4285F4;
+}
+
+/* Scopus */
+.profile-links a.scopus {
+  color: #E9711C;
+}
+
+/* ResearchGate */
+.profile-links a.researchgate {
+  color: #00CCBB;
+}
+
+/* Hover effect */
+.profile-links a:hover {
+  transform: translateY(-4px) scale(1.1);
+  filter: brightness(1.15);
+}
+/* Mantener el estilo de card para los proyectos */
+.service-item {
+  display: block; /* necesario para que <a> se comporte como bloque */
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.service-item img {
+  margin-bottom: 15px;
+}
+
+.service-item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.service-item p {
+  font-size: 0.95rem;
+  color: #555;
+}

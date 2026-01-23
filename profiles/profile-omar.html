@@ -8,6 +8,13 @@
   <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="../assets/img/Escudo_UdeG.svg" rel="icon">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-..."
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
   <style>
     body {
       background-color: #f8f9fa;
@@ -39,6 +46,45 @@
     .publication-title {
       font-weight: 600;
       font-size: 1.05rem;
+    }
+    .profile-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      font-size: 1.6rem;
+      transition: transform 0.25s ease, filter 0.25s ease, background 0.25s ease;
+    }
+
+    .profile-links a:hover {
+      background: rgba(255,255,255,0.25);
+    }
+    .profile-links a {
+      font-size: 2rem;
+      transition: transform 0.25s ease, filter 0.25s ease;
+    }
+
+    /* Colores por plataforma */
+    .profile-links a[title="ORCID"] {
+      color: #A6CE39;
+    }
+    .profile-links a[title="Google Scholar"] {
+      color: #FBBC05;
+    }
+    .profile-links a[title="Scopus"] {
+      color: #E9711C;
+    }
+    .profile-links a[title="Universidad de Guadalajara"] {
+      color: #8B0000; /* Rojo oscuro / burdeos */
+    }
+
+    /* Hover efecto */
+    .profile-links a:hover {
+      transform: translateY(-4px) scale(1.15);
+      filter: brightness(1.2);
     }
   </style>
   
@@ -79,6 +125,9 @@
                     <li><a class="dropdown-item" href="profile-fernando.html">Dr. Fernando Wario Vázquez</a></li>
                     <li><a class="dropdown-item" href="profile-primitivo.html">Dr. Primitivo Emmanuel Díaz Guerrero</a></li>
                     <li><a class="dropdown-item" href="profile-jorge.html">Dr. Jorge de Jesús Gálvez Rodríguez</a></li>
+                    <li><a class="dropdown-item" href="profile-luque.html active">Dr. Alberto Luque Chang</a></li>
+                    <li><a class="dropdown-item" href="profile-Erik.html">Dr. Erik Valdemar Cuevas Jiménez</a></li>
+                    <li><a class="dropdown-item" href="profile-Fausto.html">Dr. Fernando Abraham Fausto Martínez</a></li>
                 </ul>
               </li>
       
@@ -93,6 +142,40 @@
 <div class="profile-header text-center">
   <img src="../assets/img/Omar Foto.jpg" alt="Dr. Omar Avalos Alvarez" class="profile-img mb-3">
   <h2>Dr. Omar Avalos Alvarez</h2>
+  <div class="mt-3 d-flex justify-content-center gap-4 flex-wrap profile-links">
+
+    <!-- ORCID -->
+    <a href="https://orcid.org/0000-0003-3859-3414"
+       target="_blank"
+       title="ORCID">
+      <i class="fab fa-orcid"></i>
+    </a>
+  
+    <!-- Google Scholar -->
+    <a href="https://scholar.google.com.mx/citations?user=uHG4WpAAAAAJ&hl=es"
+       target="_blank"
+       title="Google Scholar">
+      <i class="fas fa-graduation-cap"></i>
+    </a>
+  
+    <!-- Scopus -->
+    <a href="https://www.scopus.com/authid/detail.uri?authorId=56470740100"
+       target="_blank"
+       title="Scopus">
+      <i class="fas fa-database"></i>
+    </a>
+  
+    <!-- Universidad de Guadalajara -->
+    <a href="https://academicos.cucei.udg.mx/academicos/2955386" 
+      target="_blank"
+      title="Universidad de Guadalajara">
+    <i class="fas fa-university"></i>
+    </a>
+  
+  </div>
+  <p class="mb-1">Associate Professor</p>
+  <p class="mb-0">Octavio Camarena received the B.S. degree in Electronics with Specialty in Biomedical Instrumentation from the Instituto Tecnológico de Morelia in 2005, the M.Sc. degree in Electronic Engineering and Computation from the University of Guadalajara, Mexico in 2016. Currently, he is a Ph.D. student in Electronics and Computing Sciences (UDG). His interests include the development and implementation of algorithms for the area of robotic vision and metaheuristic optimization algorithms.</p>
+</div>
   <p class="mb-1">Associate Professor</p>
   <p class="mb-0">Omar Avalos is currently working as a Professor in the Department of Computer Science at Universidad de Guadalajara. He completed his Ph.D. in Computer Science and Electronics from Universidad de Guadalajara. His research interests include Metaheuristic and Evolutionary computation for image processing, system identification, and energy applications.</p>
 </div>

@@ -8,7 +8,10 @@ students = {
     "salvador": "G-GXb7oAAAAJ",
     "jorge": "bX344o8AAAAJ",
     "fernando": "yabiCf8AAAAJ",
-    "primitivo": "rNlryGoAAAAJ"
+    "primitivo": "rNlryGoAAAAJ",
+    "erik": "V8BEdgcAAAAJ",
+    "fausto": "HYG2wK4AAAAJ",
+    "luque": "DNmKviEAAAAJ",
 }
 
 all_data = {}
